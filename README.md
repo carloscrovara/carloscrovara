@@ -1,34 +1,68 @@
-<h1 align="center">Carlos Marino Crovara</h1>
-<h3 align="center">👨‍💻 Software Developer</h3>
-
-<div align="center">
-    <a href="https://linkedin.com/in/carloscrovara" target="_blank">
-      <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;"/>
-    </a>
-    <br>
-    <a href="mailto:carloscrovara@gmail.com" target="_blank">
-      <img src=https://img.shields.io/badge/email-%23EE4831.svg?&style=for-the-badge&logo=gmail&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-    </a>
-</div>
-
-<h3 align="center">Lenguajes, Frameworks y Herramientas:</h3>
-<div align="center"> 
-  <img src="https://www.vectorlogo.zone/logos/php/php-ar21.svg" alt="php" title="PHP" alt="PHP" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/symfony/symfony-icon.svg" title="Symfony "alt="Symfony" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" title="React alt="React" height="40"/>  
-  <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" title="Node" alt="Node" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/C_Sharp_Logo_2023.svg" title="C#" alt="C#" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/dotnet/dotnet-official.svg" title=".NET" alt=".NET" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" title="Express" alt="Express" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" title="TypeScript" alt="TypeScript" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" title="HTML5" alt="HTML5" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" title="CSS3" alt="CSS3" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" title="Git" alt="Git" height="40"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" title="SQL Server" alt="SQL Server" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" title="MongoDB" alt="MongoDB" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" title="MySQL" alt="MySQL" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/docker/docker-official.svg" title="Docker" alt="Docker" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" title="Postman" alt="Postman" height="40" />
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" title="Figma" alt="Figma" height="40"/>
-</div>
+![Carlos Marino Crovara — Comunicación Digital · Desarrollo de Software](./banner.png)
+ 
+# Hola, soy Carlos Marino Crovara 👋
+ 
+Desarrollador de aplicaciones web en el **Senado de la Nación Argentina**, con formación en periodismo.
+Me interesa el punto donde se cruzan la comunicación y el software: construir herramientas claras, útiles y accesibles.
+ 
+- 💼 Desarrollo y mantengo aplicaciones web en el Senado.
+- 🎓 Estudio la Tecnicatura en Desarrollo de Software en el IFTS 11.
+- 📰 Soy Licenciado en Periodismo (USAL).
+- 🌐 Mi portfolio: [carloscrovara.com](https://carloscrovara.com)
+## Habilidades
+ 
+### Lenguajes
+ 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+ 
+### Frameworks y librerías
+ 
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat&logo=symfony&logoColor=white)
+![Node](https://img.shields.io/badge/Node-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+ 
+### Bases de datos
+ 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![OracleDB](https://img.shields.io/badge/OracleDB-F80000?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+ 
+### Herramientas y cloud
+ 
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat&logo=dbeaver&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
+ 
+### Metodologías
+ 
+![Scrum](https://img.shields.io/badge/Scrum-0F172A?style=flat)
+ 
+### Idiomas
+ 
+![Inglés B2](https://img.shields.io/badge/Inglés-B2-0F172A?style=flat)
+ 
+## Contacto
+ 
+[![Web](https://img.shields.io/badge/Web-carloscrovara.com-0F172A?style=flat&logo=googlechrome&logoColor=5EEAD4)](https://carloscrovara.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos_Marino_Crovara-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carloscrovara)
+[![X](https://img.shields.io/badge/X-@carloscrovara-000000?style=flat&logo=x&logoColor=white)](https://x.com/carloscrovara)
