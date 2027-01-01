@@ -53,12 +53,9 @@ Me interesa el punto donde se cruzan la comunicación y el software: construir h
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat&logo=obsidian&logoColor=white)
  
-### Metodologías
+### Metodologías e idiomas
  
 ![Scrum](https://img.shields.io/badge/Scrum-0F172A?style=flat)
- 
-### Idiomas
- 
 ![Inglés B2](https://img.shields.io/badge/Inglés-B2-0F172A?style=flat)
  
 ## Contacto
