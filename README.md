@@ -1,3 +1,5 @@
+![Carlos Marino Crovara — Comunicación Digital · Desarrollo de Software](./banner.png)
+
 # Hola, soy Carlos Marino Crovara 👋
  
 Desarrollador de aplicaciones web en el **Senado de la Nación Argentina**, con formación en periodismo.
